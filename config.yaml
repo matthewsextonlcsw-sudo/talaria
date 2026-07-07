@@ -1,0 +1,14 @@
+model:
+  default: x-ai/grok-4.3     # any strong tool-calling model works — swap freely (hermes model)
+  provider: openrouter
+
+toolsets:
+- hermes-cli
+
+agent:
+  name: Talaria
+  max_turns: 90
+  gateway_timeout: 1800
+  api_max_retries: 3
+  tool_use_enforcement: auto
+  verbose: false

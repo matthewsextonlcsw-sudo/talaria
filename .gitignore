@@ -1,0 +1,16 @@
+# hermes profile runtime state — never publish (user-owned per distribution semantics)
+memories/
+sessions/
+logs/
+workspace/
+home/
+plans/
+skins/
+cron/
+*_cache/
+state.db*
+auth.json
+auth.lock
+.env
+local/
+*.tar.gz
