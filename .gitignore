@@ -1,16 +1,20 @@
-# hermes profile runtime state — never publish (user-owned per distribution semantics)
+# Hermes profile runtime state — never publish (user-owned per distribution semantics)
+.env
+.env.*
+!.env.EXAMPLE
+auth.json
+auth.lock
 memories/
 sessions/
 logs/
 workspace/
-home/
 plans/
+home/
+local/
 skins/
 cron/
-*_cache/
 state.db*
-auth.json
-auth.lock
-.env
-local/
+*_cache/
+__pycache__/
+*.pyc
 *.tar.gz

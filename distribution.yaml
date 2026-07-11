@@ -1,13 +1,18 @@
 name: talaria
-version: 1.0.0
-description: "Talaria — a discipline harness for Hermes Agent. Ten enforced rules that make any model behave like a careful senior operator: probe before diagnosing, verify by counts, finish the turn, escalate judgment calls instead of faking them."
+version: 1.1.0
+description: "Talaria — a discipline and verified-action harness for Hermes Agent. Ten behavioral rules plus a permissioned action loop for careful, evidence-backed tool use."
 hermes_requires: ">=0.12.0"
-author: "Matthew Sexton (Mental Wealth Solutions) & Claude Fable 5"
+author: "Matthew Sexton (Mental Wealth Solutions), Claude Fable 5 & OpenAI Codex"
 license: "MIT"
 env_requires:
   - name: OPENROUTER_API_KEY
     description: "OpenRouter API key (default brain is x-ai/grok-4.3 — swap any model in config.yaml)"
     required: true
 distribution_owned:
+  - README.md
   - SOUL.md
   - distribution.yaml
+  - scripts/validate_distribution.py
+  - skills/verified-action-loop/
+  - templates/OPERATOR.md
+  - tests/test_distribution.py
