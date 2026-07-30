@@ -10,5 +10,7 @@ agent:
   max_turns: 90
   gateway_timeout: 1800
   api_max_retries: 3
-  tool_use_enforcement: auto
+  # Keep this explicit for local/Qwen-class models that otherwise narrate
+  # intended tool calls instead of making them.
+  tool_use_enforcement: true
   verbose: false
